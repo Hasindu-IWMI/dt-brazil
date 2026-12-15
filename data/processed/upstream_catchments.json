@@ -58,14 +58,14 @@
     "dam_ratio": 0.16
    },
    "2026": {
-    "days": 319,
-    "rain_mm": 1747,
-    "runoff_mm": 569,
+    "days": 347,
+    "rain_mm": 2095,
+    "runoff_mm": 684,
     "ratio": 0.33,
-    "dam_days": 317,
-    "dam_rain_mm": 1713,
-    "dam_runoff_mm": 430,
-    "dam_ratio": 0.25
+    "dam_days": 347,
+    "dam_rain_mm": 2073,
+    "dam_runoff_mm": 530,
+    "dam_ratio": 0.26
    }
   }
  },
@@ -182,14 +182,14 @@
     "dam_ratio": 0.24
    },
    "2026": {
-    "days": 318,
-    "rain_mm": 1668,
-    "runoff_mm": 700,
-    "ratio": 0.42,
-    "dam_days": 316,
-    "dam_rain_mm": 1666,
-    "dam_runoff_mm": 466,
-    "dam_ratio": 0.28
+    "days": 346,
+    "rain_mm": 2037,
+    "runoff_mm": 802,
+    "ratio": 0.39,
+    "dam_days": 346,
+    "dam_rain_mm": 1951,
+    "dam_runoff_mm": 571,
+    "dam_ratio": 0.29
    }
   }
  }

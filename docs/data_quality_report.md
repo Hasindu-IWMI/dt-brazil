@@ -1,15 +1,15 @@
 # Data quality report: upper Atibaia pilot
 
-Generated 2026-11-16 11:10 UTC by `pipeline/process.py`. Every figure is computed from the files in `data/raw`.
+Generated 2026-12-15 07:43 UTC by `pipeline/process.py`. Every figure is computed from the files in `data/raw`.
 
 ## 1. Reservoir records (ANA SAR, Cantareira module)
 
 | Reservoir | First day | Last day | Days present | Days missing in span | Missing inflow | Missing release | Volume % vs hm3 mismatch |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Jaguari-Jacareí | 1984-01-01 | 2026-11-13 | 15658 | 0 | 0 | 0 | 6084 of 15658 days differ by more than 0.5 points |
-| Cachoeira | 1984-01-01 | 2026-11-13 | 15658 | 0 | 0 | 0 | 6007 of 15658 days differ by more than 0.5 points |
-| Atibainha | 1984-01-01 | 2026-11-13 | 15658 | 0 | 0 | 0 | 9587 of 15658 days differ by more than 0.5 points |
-| Paiva Castro | 1984-01-01 | 2026-11-13 | 14196 | 1462 | 0 | 0 | 5843 of 14196 days differ by more than 0.5 points |
+| Jaguari-Jacareí | 1984-01-01 | 2026-12-14 | 15689 | 0 | 0 | 0 | 6084 of 15689 days differ by more than 0.5 points |
+| Cachoeira | 1984-01-01 | 2026-12-14 | 15689 | 0 | 0 | 0 | 6007 of 15689 days differ by more than 0.5 points |
+| Atibainha | 1984-01-01 | 2026-12-14 | 15689 | 0 | 0 | 0 | 9587 of 15689 days differ by more than 0.5 points |
+| Paiva Castro | 1984-01-01 | 2026-12-14 | 14227 | 1462 | 0 | 0 | 5843 of 14227 days differ by more than 0.5 points |
 
 Gaps longer than 30 days: Paiva Castro, 1461 days after 1999-12-31.
 
@@ -23,27 +23,27 @@ The last column tests the records against themselves: reported percentage versus
 | Jaguari-Jacareí | 1999-06 | 1999-12 | 595.04 | 808.04 |
 | Jaguari-Jacareí | 2000-01 | 2003-12 | 807.86 | 808.04 |
 | Jaguari-Jacareí | 2004-01 | 2004-08 | 599.21 | 808.04 |
-| Jaguari-Jacareí | 2004-09 | 2026-11 | 808.05 | 808.04 |
+| Jaguari-Jacareí | 2004-09 | 2026-12 | 808.05 | 808.04 |
 | Cachoeira | 1984-01 | 2003-12 | 70.34 | 69.65 |
 | Cachoeira | 2004-01 | 2008-12 | 68.79 | 69.65 |
 | Cachoeira | 2009-01 | 2010-03 | 70.55 | 69.65 |
-| Cachoeira | 2010-04 | 2026-11 | 69.65 | 69.65 |
+| Cachoeira | 2010-04 | 2026-12 | 69.65 | 69.65 |
 | Atibainha | 1984-01 | 1998-05 | 130.28 | 96.25 |
 | Atibainha | 1998-06 | 1998-06 | 100.17 | 96.25 |
 | Atibainha | 1998-07 | 1999-05 | 130.29 | 96.25 |
 | Atibainha | 1999-06 | 2003-12 | 100.16 | 96.25 |
 | Atibainha | 2004-01 | 2008-12 | 99.31 | 96.25 |
 | Atibainha | 2009-01 | 2010-03 | 100.16 | 96.25 |
-| Atibainha | 2010-04 | 2026-11 | 96.25 | 96.25 |
+| Atibainha | 2010-04 | 2026-12 | 96.25 | 96.25 |
 | Paiva Castro | 1984-01 | 1999-05 | 27.58 | 7.61 |
 | Paiva Castro | 1999-06 | 1999-12 | 9.45 | 7.61 |
-| Paiva Castro | 2004-01 | 2026-11 | 7.61 | 7.61 |
+| Paiva Castro | 2004-01 | 2026-12 | 7.61 | 7.61 |
 
 The mismatches counted in section 1 come from these capacity changes, not from bad values: using the capacity in force for each month, 0 reservoir-days remain inconsistent by more than 0.5 points. System storage is therefore expressed against the sum of the capacities in force on each day. Volumes on either side of a revision are not strictly comparable.
 
 ## 2. System storage and the implied net export
 
-- Days with all four reservoirs reported: 14196 (1984-01-01 to 2026-11-13).
+- Days with all four reservoirs reported: 14227 (1984-01-01 to 2026-12-14).
 - Lowest system storage in the downloaded record: -23.3% of useful volume on 2015-02-02 (-228.7 hm3).
 - Highest: 100.5% on 2010-04-08.
 
@@ -89,7 +89,7 @@ Implied net export, 30-day running mean, against the withdrawal limit of the ban
 | 2023 | 365 | 25.0 | 20.6 to 27.7 | 0 of 365 | 33.0 |
 | 2024 | 366 | 21.9 | 19.1 to 30.5 | 0 of 366 | 33.0 |
 | 2025 | 365 | 24.7 | 18.6 to 29.4 | 11 of 365 | 31.0 |
-| 2026 | 317 | 17.8 | 15.6 to 21.7 | 5 of 317 | 27.0 |
+| 2026 | 348 | 17.9 | 15.6 to 23.3 | 5 of 348 | 27.0 |
 
 Reading this table: the implied export is a residual. It should sit near the real withdrawal to Sao Paulo only if SAR's inflow is the natural inflow and evaporation is small. A persistent value far above the band limit, or negative, signals that one of those assumptions fails or that a transfer is unaccounted for (the Paraiba do Sul link feeds Atibainha since 2018).
 

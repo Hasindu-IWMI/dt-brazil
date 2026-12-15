@@ -1,6 +1,6 @@
 # Rain gauge audit
 
-Generated 2026-11-16 11:10 UTC by `pipeline/audit_rain.py`. Gauges are judged only against each other; no model output is used.
+Generated 2026-12-15 07:44 UTC by `pipeline/audit_rain.py`. Gauges are judged only against each other; no model output is used.
 
 Rules: at least 25 days reported, total under 25% of the regional median, median at least 50 mm (dry-record month); at least 330 days reported, ratio to the regional median under 70% or over 140% of the gauge's own median ratio (anomalous year).
 
@@ -27,23 +27,23 @@ Rules: at least 25 days reported, total under 25% of the regional median, median
 | 2246174 | Joanópolis (ANA) | 12 | 1.08 | 0.80 (2016) to 1.19 (2020) | 0 | none |
 | 2346446 | Nazaré Paulista (ANA) | 10 | 0.99 | 0.75 (2015) to 1.16 (2025) | 4 | none |
 | SIBH-1132 | CACHOEIRA (CEMADEN, telemetric) | 1 | 1.01 | 1.01 (2015) to 1.01 (2015) | 0 | none |
-| SIBH-13 | Piracaia (Desemboque do Túnel - 6) (SABESP, telemetric) | 1 | 1.14 | 1.14 (2025) to 1.14 (2025) | 2 | none |
+| SIBH-13 | Piracaia (Desemboque do Túnel - 6) (SABESP, telemetric) | 2 | 0.96 | 0.78 (2026) to 1.14 (2025) | 2 | none |
 | SIBH-27832 | Joanópolis (03- Ribeirão da Correnteza) (CEMADEN, telemetric) | 1 | 1.58 | 1.58 (2022) to 1.58 (2022) | 2 | none |
 | SIBH-1449 | JOANOPOLIS02 (CEMADEN, telemetric) | 2 | 0.91 | 0.84 (2015) to 0.97 (2016) | 1 | none |
 | SIBH-33857 | Rio Atibainha - Montante Atibainha (SAISP, telemetric) | 2 | 1.05 | 1.00 (2022) to 1.09 (2023) | 0 | none |
-| SIBH-1398 | Nazaré Paulista (Atibainha Montante) (SP ÁGUAS, telemetric) | 2 | 1.09 | 1.00 (2022) to 1.19 (2025) | 0 | none |
-| SIBH-1431 | Piracaia (Cachoeira Montante) (SP ÁGUAS, telemetric) | 8 | 0.89 | 0.78 (2016) to 1.02 (2018) | 1 | none |
+| SIBH-1398 | Nazaré Paulista (Atibainha Montante) (SP ÁGUAS, telemetric) | 3 | 1.14 | 1.00 (2022) to 1.19 (2025) | 0 | none |
+| SIBH-1431 | Piracaia (Cachoeira Montante) (SP ÁGUAS, telemetric) | 9 | 0.92 | 0.78 (2016) to 1.02 (2018) | 1 | none |
 | SIBH-1202 | CENTRO (CEMADEN, telemetric) | 6 | 1.06 | 0.93 (2016) to 1.38 (2022) | 0 | none |
-| SIBH-11 | Piracaia (Barragem Cachoeira) (SABESP, telemetric) | 16 | 1.04 | 0.87 (2022) to 1.25 (2014) | 0 | none |
+| SIBH-11 | Piracaia (Barragem Cachoeira) (SABESP, telemetric) | 17 | 1.02 | 0.60 (2026) to 1.25 (2014) | 0 | 2026 |
 | SIBH-27081 | Piracaia (Caras) (CEMADEN, telemetric) | 2 | 0.95 | 0.89 (2017) to 1.01 (2016) | 1 | none |
 | SIBH-33477 | Piracaia - SP (IAC, telemetric) | 1 | 0.87 | 0.87 (2025) to 0.87 (2025) | 3 | none |
-| SIBH-15 | Nazaré Paulista (Barragem Atibainha) (SABESP, telemetric) | 16 | 1.01 | 0.84 (2013) to 1.26 (2019) | 1 | none |
-| SIBH-831 | Piracaia (Rio Cachoeira - Centro) (SAISP, telemetric) | 1 | 0.89 | 0.89 (2025) to 0.89 (2025) | 0 | none |
-| SIBH-33279 | Nazaré Paulista (Mascate) (SP ÁGUAS, telemetric) | 3 | 0.65 | 0.63 (2022) to 0.86 (2025) | 0 | none |
-| SIBH-5 | Joanópolis (Barragem Jacareí) (SABESP, telemetric) | 2 | 1.08 | 0.85 (2022) to 1.30 (2025) | 0 | none |
+| SIBH-15 | Nazaré Paulista (Barragem Atibainha) (SABESP, telemetric) | 17 | 1.01 | 0.84 (2013) to 1.26 (2019) | 1 | none |
+| SIBH-831 | Piracaia (Rio Cachoeira - Centro) (SAISP, telemetric) | 2 | 0.95 | 0.89 (2025) to 1.01 (2026) | 0 | none |
+| SIBH-33279 | Nazaré Paulista (Mascate) (SP ÁGUAS, telemetric) | 4 | 0.76 | 0.63 (2022) to 1.32 (2026) | 0 | 2026 |
+| SIBH-5 | Joanópolis (Barragem Jacareí) (SABESP, telemetric) | 3 | 1.10 | 0.85 (2022) to 1.30 (2025) | 0 | none |
 | SIBH-27826 | POLICIA MILITAR (CEMADEN, telemetric) | 3 | 1.53 | 1.27 (2021) to 1.60 (2022) | 0 | none |
-| SIBH-17 | Nazaré Paulista (Emboque do Tunel 5) (SABESP, telemetric) | 1 | 0.95 | 0.95 (2025) to 0.95 (2025) | 0 | none |
-| SIBH-35353 | Santa Isabel (EEAB Paraíba do Sul - Atibainha) (SABESP, telemetric) | 0 | no complete year | | 1 | |
+| SIBH-17 | Nazaré Paulista (Emboque do Tunel 5) (SABESP, telemetric) | 2 | 0.97 | 0.95 (2025) to 0.99 (2026) | 0 | none |
+| SIBH-35353 | Santa Isabel (EEAB Paraíba do Sul - Atibainha) (SABESP, telemetric) | 1 | 0.82 | 0.82 (2026) to 0.82 (2026) | 1 | none |
 | SIBH-1080 | Piracaia (Dobrada) (CEMADEN, telemetric) | 6 | 0.69 | 0.50 (2016) to 1.19 (2021) | 24 | 2021 |
 | SIBH-33364 | Bom Jesus dos Perdões - SP (IAC, telemetric) | 0 | no complete year | | 0 | |
 | SIBH-35494 | Santa Isabel (Captação Represa do Jaguari) (SABESP, telemetric) | 0 | no complete year | | 0 | |
@@ -95,7 +95,7 @@ Count of flagged months per year (only years with at least one flag are listed).
 | 2023 | 1196 |  | (327 days) | 1453 |  | (321 days) |  | 1527 | (253 days) | (7 days) |  | (304 days) |  | 1667 | (297 days) | (325 days) | (263 days) | 1493 |  |  | 1595 |  | 999 | (284 days) | 2342 |  |  | (199 days) |  |  | 2479 |  | 1527 |
 | 2024 | 897 |  |  |  |  | 1031 |  | 1333 | 1184 | (72 days) | (239 days) | (239 days) |  | (146 days) | (230 days) | (226 days) |  | 1463 | (225 days) | (210 days) | 1403 | (56 days) | (226 days) | (290 days) | (156 days) | (228 days) |  | (289 days) | (236 days) |  | (275 days) | (135 days) | 1258 |
 | 2025 | 886 |  |  |  |  | 1063 |  | 1181 | 1228 | (18 days) | 1201 | (201 days) |  |  | 1256 | 1024 |  | 1052 | (208 days) | 917 | 1203 | 942 | 913 | 1378 | (115 days) | 1002 | (193 days) | (302 days) | (325 days) | (69 days) | (213 days) | (303 days) | 1058 |
-| 2026 | (150 days) |  |  |  |  | (76 days) |  | (212 days) | (212 days) |  | (319 days) | (241 days) |  |  | (317 days) | (319 days) | (12 days) | (319 days) | (203 days) | (262 days) | (319 days) | (318 days) | (316 days) | (319 days) |  | (317 days) | (308 days) | (88 days) | (311 days) | (311 days) | (242 days) | (306 days) | too few gauges |
+| 2026 | (150 days) |  |  |  |  | (76 days) |  | (212 days) | (212 days) |  | 1575 | (256 days) |  |  | 2284 | 1916 | (12 days) | 1206* | (224 days) | (266 days) | 2154 | 2022 | 2655* | 2203 |  | 1994 | 1652 | (113 days) | (315 days) | (320 days) | (242 days) | (310 days) | 2008 |
 
 ## Coverage: gauges reporting at least 330 days, by year
 
@@ -143,4 +143,4 @@ Count of flagged months per year (only years with at least one flag are listed).
 | 2023 | 9 |
 | 2024 | 6 |
 | 2025 | 14 |
-| 2026 | 0 |
+| 2026 | 10 |

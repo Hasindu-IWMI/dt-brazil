@@ -1,7 +1,7 @@
 {
  "source": "SP Águas SIBH (public API)",
  "radius_km": 20.0,
- "retrieved": "2026-11-16",
+ "retrieved": "2026-12-15",
  "candidates": [
   {
    "id": "1132",
@@ -37,12 +37,12 @@
     "atibainha_dam": 3.2
    },
    "excluded": "",
-   "days_kept": 306,
-   "hours": 7390,
-   "days_incomplete": 3,
+   "days_kept": 333,
+   "hours": 8080,
+   "days_incomplete": 5,
    "days_invalid_hour": 0,
    "first_day": "2026-01-14",
-   "last_day": "2026-11-15",
+   "last_day": "2026-12-13",
    "used": false,
    "not_used": "co-located with 13, which leads the site; this gauge fills its gaps"
   },
@@ -65,7 +65,7 @@
    "first_day": "2014-12-18",
    "last_day": "2026-01-13",
    "used": true,
-   "site_days": 978,
+   "site_days": 1005,
    "site_filled_from": [
     "372"
    ]
@@ -82,14 +82,14 @@
     "atibainha_dam": 25.9
    },
    "excluded": "",
-   "days_kept": 2082,
-   "hours": 74045,
-   "days_incomplete": 1618,
+   "days_kept": 2097,
+   "hours": 74609,
+   "days_incomplete": 1629,
    "days_invalid_hour": 0,
    "first_day": "2015-03-01",
-   "last_day": "2026-11-15",
+   "last_day": "2026-12-10",
    "used": true,
-   "site_days": 2082,
+   "site_days": 2097,
    "site_filled_from": []
   },
   {
@@ -141,8 +141,8 @@
    },
    "excluded": "",
    "days_kept": 866,
-   "hours": 21097,
-   "days_incomplete": 23,
+   "hours": 21101,
+   "days_incomplete": 24,
    "days_invalid_hour": 0,
    "first_day": "2022-01-02",
    "last_day": "2024-05-28",
@@ -162,14 +162,14 @@
     "atibainha_dam": 5.4
    },
    "excluded": "",
-   "days_kept": 1593,
-   "hours": 38795,
-   "days_incomplete": 30,
+   "days_kept": 1620,
+   "hours": 39485,
+   "days_incomplete": 32,
    "days_invalid_hour": 1,
    "first_day": "2018-03-22",
-   "last_day": "2026-11-15",
+   "last_day": "2026-12-13",
    "used": true,
-   "site_days": 1593,
+   "site_days": 1620,
    "site_filled_from": []
   },
   {
@@ -233,14 +233,14 @@
     "atibainha_dam": 15.4
    },
    "excluded": "",
-   "days_kept": 3947,
-   "hours": 95696,
-   "days_incomplete": 53,
+   "days_kept": 3974,
+   "hours": 96386,
+   "days_incomplete": 55,
    "days_invalid_hour": 0,
    "first_day": "2015-06-14",
-   "last_day": "2026-11-15",
+   "last_day": "2026-12-13",
    "used": true,
-   "site_days": 3947,
+   "site_days": 3974,
    "site_filled_from": []
   },
   {
@@ -361,14 +361,14 @@
     "atibainha_dam": 10.3
    },
    "excluded": "",
-   "days_kept": 6113,
-   "hours": 147612,
-   "days_incomplete": 45,
+   "days_kept": 6136,
+   "hours": 148277,
+   "days_incomplete": 51,
    "days_invalid_hour": 1,
    "first_day": "2010-01-02",
-   "last_day": "2026-11-15",
+   "last_day": "2026-12-14",
    "used": true,
-   "site_days": 6130,
+   "site_days": 6158,
    "site_filled_from": [
     "33277"
    ]
@@ -420,12 +420,12 @@
     "atibainha_dam": 10.9
    },
    "excluded": "",
-   "days_kept": 1593,
-   "hours": 39243,
-   "days_incomplete": 55,
+   "days_kept": 1621,
+   "hours": 39935,
+   "days_incomplete": 56,
    "days_invalid_hour": 0,
    "first_day": "2010-01-02",
-   "last_day": "2026-11-15",
+   "last_day": "2026-12-14",
    "used": false,
    "not_used": "co-located with 11, which leads the site; this gauge fills its gaps"
   },
@@ -469,29 +469,15 @@
     "atibainha_dam": 12.4
    },
    "excluded": "",
-   "days_kept": 2088,
-   "hours": 65629,
-   "days_incomplete": 883,
+   "days_kept": 2109,
+   "hours": 66300,
+   "days_incomplete": 891,
    "days_invalid_hour": 0,
    "first_day": "2015-01-02",
-   "last_day": "2026-11-15",
+   "last_day": "2026-12-14",
    "used": true,
-   "site_days": 2088,
+   "site_days": 2109,
    "site_filled_from": []
-  },
-  {
-   "id": "35832",
-   "prefix": "1000911",
-   "owner": "SABESP",
-   "name": "Nazaré Paulista (Precipitação Radar Bacia do Atibainha)",
-   "lat": -23.1765,
-   "lon": -46.38977,
-   "km_to_centroid": {
-    "cachoeira_dam": 31.9,
-    "atibainha_dam": 11.3
-   },
-   "excluded": "radar product, not a gauge",
-   "used": false
   },
   {
    "id": "35785",
@@ -506,28 +492,6 @@
    },
    "excluded": "owned by ANA; taken from ANA's service",
    "used": false
-  },
-  {
-   "id": "33477",
-   "prefix": "IAC-Piracaia - SP",
-   "owner": "IAC",
-   "name": "Piracaia - SP",
-   "lat": -23.06038,
-   "lon": -46.35736,
-   "km_to_centroid": {
-    "cachoeira_dam": 20.9,
-    "atibainha_dam": 11.3
-   },
-   "excluded": "",
-   "days_kept": 810,
-   "hours": 20343,
-   "days_incomplete": 51,
-   "days_invalid_hour": 0,
-   "first_day": "2024-05-07",
-   "last_day": "2026-11-14",
-   "used": true,
-   "site_days": 810,
-   "site_filled_from": []
   },
   {
    "id": "367",
@@ -551,28 +515,61 @@
    "not_used": "no complete day"
   },
   {
-   "id": "15",
-   "prefix": "1001178",
+   "id": "33477",
+   "prefix": "IAC-Piracaia - SP",
+   "owner": "IAC",
+   "name": "Piracaia - SP",
+   "lat": -23.06038,
+   "lon": -46.35736,
+   "km_to_centroid": {
+    "cachoeira_dam": 20.9,
+    "atibainha_dam": 11.3
+   },
+   "excluded": "",
+   "days_kept": 814,
+   "hours": 20419,
+   "days_incomplete": 51,
+   "days_invalid_hour": 0,
+   "first_day": "2024-05-07",
+   "last_day": "2026-11-19",
+   "used": true,
+   "site_days": 814,
+   "site_filled_from": []
+  },
+  {
+   "id": "35832",
+   "prefix": "1000911",
+   "owner": "SABESP",
+   "name": "Nazaré Paulista (Precipitação Radar Bacia do Atibainha)",
+   "lat": -23.1765,
+   "lon": -46.38977,
+   "km_to_centroid": {
+    "cachoeira_dam": 31.9,
+    "atibainha_dam": 11.3
+   },
+   "excluded": "radar product, not a gauge",
+   "used": false
+  },
+  {
+   "id": "35576",
+   "prefix": "1000198",
    "owner": "SABESP",
    "name": "Nazaré Paulista (Barragem Atibainha)",
-   "lat": -23.17389,
-   "lon": -46.3927,
+   "lat": -23.17392,
+   "lon": -46.39273,
    "km_to_centroid": {
     "cachoeira_dam": 31.9,
     "atibainha_dam": 11.5
    },
    "excluded": "",
-   "days_kept": 6092,
-   "hours": 147280,
-   "days_incomplete": 55,
-   "days_invalid_hour": 4,
-   "first_day": "2010-01-02",
-   "last_day": "2026-11-15",
-   "used": true,
-   "site_days": 6126,
-   "site_filled_from": [
-    "1436"
-   ]
+   "days_kept": 0,
+   "hours": 0,
+   "days_incomplete": 0,
+   "days_invalid_hour": 0,
+   "first_day": null,
+   "last_day": null,
+   "used": false,
+   "not_used": "no complete day"
   },
   {
    "id": "21",
@@ -596,25 +593,28 @@
    "not_used": "no complete day"
   },
   {
-   "id": "35576",
-   "prefix": "1000198",
+   "id": "15",
+   "prefix": "1001178",
    "owner": "SABESP",
    "name": "Nazaré Paulista (Barragem Atibainha)",
-   "lat": -23.17392,
-   "lon": -46.39273,
+   "lat": -23.17389,
+   "lon": -46.3927,
    "km_to_centroid": {
     "cachoeira_dam": 31.9,
     "atibainha_dam": 11.5
    },
    "excluded": "",
-   "days_kept": 0,
-   "hours": 0,
-   "days_incomplete": 0,
-   "days_invalid_hour": 0,
-   "first_day": null,
-   "last_day": null,
-   "used": false,
-   "not_used": "no complete day"
+   "days_kept": 6120,
+   "hours": 147973,
+   "days_incomplete": 56,
+   "days_invalid_hour": 4,
+   "first_day": "2010-01-02",
+   "last_day": "2026-12-14",
+   "used": true,
+   "site_days": 6154,
+   "site_filled_from": [
+    "1436"
+   ]
   },
   {
    "id": "29130",
@@ -642,12 +642,12 @@
     "atibainha_dam": 12.0
    },
    "excluded": "",
-   "days_kept": 3359,
-   "hours": 88265,
-   "days_incomplete": 389,
+   "days_kept": 3384,
+   "hours": 88951,
+   "days_incomplete": 393,
    "days_invalid_hour": 0,
    "first_day": "2015-03-01",
-   "last_day": "2026-11-15",
+   "last_day": "2026-12-13",
    "used": false,
    "not_used": "co-located with 15, which leads the site; this gauge fills its gaps"
   },
@@ -663,12 +663,12 @@
     "atibainha_dam": 12.1
    },
    "excluded": "",
-   "days_kept": 840,
-   "hours": 21161,
+   "days_kept": 844,
+   "hours": 21237,
    "days_incomplete": 62,
    "days_invalid_hour": 0,
    "first_day": "2024-05-07",
-   "last_day": "2026-11-15",
+   "last_day": "2026-11-19",
    "used": false,
    "not_used": "co-located with 15, which leads the site; this gauge fills its gaps"
   },
@@ -684,14 +684,14 @@
     "atibainha_dam": 12.3
    },
    "excluded": "",
-   "days_kept": 777,
-   "hours": 19012,
-   "days_incomplete": 22,
+   "days_kept": 805,
+   "hours": 19705,
+   "days_incomplete": 23,
    "days_invalid_hour": 0,
    "first_day": "2018-02-08",
-   "last_day": "2026-11-15",
+   "last_day": "2026-12-14",
    "used": true,
-   "site_days": 777,
+   "site_days": 805,
    "site_filled_from": []
   },
   {
@@ -734,14 +734,14 @@
     "atibainha_dam": 13.6
    },
    "excluded": "",
-   "days_kept": 1643,
-   "hours": 40163,
-   "days_incomplete": 40,
+   "days_kept": 1671,
+   "hours": 40856,
+   "days_incomplete": 41,
    "days_invalid_hour": 4,
    "first_day": "2010-01-02",
-   "last_day": "2026-11-15",
+   "last_day": "2026-12-14",
    "used": true,
-   "site_days": 1643,
+   "site_days": 1671,
    "site_filled_from": []
   },
   {
@@ -756,14 +756,38 @@
     "atibainha_dam": 18.9
    },
    "excluded": "",
-   "days_kept": 961,
-   "hours": 23256,
-   "days_incomplete": 12,
+   "days_kept": 989,
+   "hours": 23949,
+   "days_incomplete": 13,
    "days_invalid_hour": 0,
    "first_day": "2020-11-07",
-   "last_day": "2026-11-15",
+   "last_day": "2026-12-14",
    "used": false,
    "not_used": "co-located with 5, which leads the site; this gauge fills its gaps"
+  },
+  {
+   "id": "5",
+   "prefix": "179",
+   "owner": "SABESP",
+   "name": "Joanópolis (Barragem Jacareí)",
+   "lat": -22.97151,
+   "lon": -46.33003,
+   "km_to_centroid": {
+    "cachoeira_dam": 15.0,
+    "atibainha_dam": 19.1
+   },
+   "excluded": "",
+   "days_kept": 1548,
+   "hours": 37567,
+   "days_incomplete": 28,
+   "days_invalid_hour": 0,
+   "first_day": "2010-01-02",
+   "last_day": "2026-06-15",
+   "used": true,
+   "site_days": 1747,
+   "site_filled_from": [
+    "7"
+   ]
   },
   {
    "id": "365",
@@ -785,30 +809,6 @@
    "last_day": null,
    "used": false,
    "not_used": "no complete day"
-  },
-  {
-   "id": "5",
-   "prefix": "179",
-   "owner": "SABESP",
-   "name": "Joanópolis (Barragem Jacareí)",
-   "lat": -22.97151,
-   "lon": -46.33003,
-   "km_to_centroid": {
-    "cachoeira_dam": 15.0,
-    "atibainha_dam": 19.1
-   },
-   "excluded": "",
-   "days_kept": 1548,
-   "hours": 37567,
-   "days_incomplete": 28,
-   "days_invalid_hour": 0,
-   "first_day": "2010-01-02",
-   "last_day": "2026-06-15",
-   "used": true,
-   "site_days": 1719,
-   "site_filled_from": [
-    "7"
-   ]
   },
   {
    "id": "35608",
@@ -879,14 +879,14 @@
     "atibainha_dam": 15.8
    },
    "excluded": "",
-   "days_kept": 943,
-   "hours": 22885,
-   "days_incomplete": 15,
+   "days_kept": 970,
+   "hours": 23575,
+   "days_incomplete": 17,
    "days_invalid_hour": 0,
    "first_day": "2019-01-24",
-   "last_day": "2026-11-15",
+   "last_day": "2026-12-13",
    "used": true,
-   "site_days": 943,
+   "site_days": 970,
    "site_filled_from": []
   },
   {
@@ -901,14 +901,14 @@
     "atibainha_dam": 15.9
    },
    "excluded": "",
-   "days_kept": 501,
-   "hours": 12287,
-   "days_incomplete": 16,
+   "days_kept": 529,
+   "hours": 12980,
+   "days_incomplete": 17,
    "days_invalid_hour": 0,
    "first_day": "2025-06-17",
-   "last_day": "2026-11-15",
+   "last_day": "2026-12-14",
    "used": true,
-   "site_days": 501,
+   "site_days": 529,
    "site_filled_from": []
   },
   {
@@ -958,14 +958,14 @@
     "atibainha_dam": 16.5
    },
    "excluded": "",
-   "days_kept": 3200,
-   "hours": 81053,
-   "days_incomplete": 281,
+   "days_kept": 3225,
+   "hours": 81722,
+   "days_incomplete": 285,
    "days_invalid_hour": 0,
    "first_day": "2015-01-02",
-   "last_day": "2026-11-15",
+   "last_day": "2026-12-14",
    "used": true,
-   "site_days": 3200,
+   "site_days": 3225,
    "site_filled_from": []
   },
   {
@@ -980,14 +980,14 @@
     "atibainha_dam": 16.7
    },
    "excluded": "",
-   "days_kept": 872,
-   "hours": 21442,
+   "days_kept": 876,
+   "hours": 21518,
    "days_incomplete": 30,
    "days_invalid_hour": 0,
    "first_day": "2024-05-07",
-   "last_day": "2026-11-15",
+   "last_day": "2026-11-19",
    "used": true,
-   "site_days": 872,
+   "site_days": 876,
    "site_filled_from": []
   },
   {
@@ -1002,14 +1002,14 @@
     "atibainha_dam": 17.9
    },
    "excluded": "",
-   "days_kept": 380,
-   "hours": 9221,
-   "days_incomplete": 6,
+   "days_kept": 389,
+   "hours": 9616,
+   "days_incomplete": 23,
    "days_invalid_hour": 0,
    "first_day": "2025-10-22",
-   "last_day": "2026-11-15",
+   "last_day": "2026-12-06",
    "used": true,
-   "site_days": 380,
+   "site_days": 389,
    "site_filled_from": []
   },
   {
@@ -1025,8 +1025,8 @@
    },
    "excluded": "",
    "days_kept": 2875,
-   "hours": 74011,
-   "days_incomplete": 320,
+   "hours": 74240,
+   "days_incomplete": 349,
    "days_invalid_hour": 0,
    "first_day": "2015-10-23",
    "last_day": "2026-11-10",
@@ -1060,14 +1060,14 @@
     "atibainha_dam": 32.3
    },
    "excluded": "",
-   "days_kept": 752,
-   "hours": 18997,
+   "days_kept": 756,
+   "hours": 19072,
    "days_incomplete": 54,
    "days_invalid_hour": 0,
    "first_day": "2024-06-26",
-   "last_day": "2026-11-15",
+   "last_day": "2026-11-19",
    "used": true,
-   "site_days": 752,
+   "site_days": 756,
    "site_filled_from": []
   },
   {
